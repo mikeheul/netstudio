@@ -4,6 +4,7 @@ Les versions les plus récentes sont en haut.
 
 ## 2.13
 
+- **Nouveau logo** : icône de l'application, de la barre de navigation et de l'onglet mis à jour.
 - **Port-security** (commutateurs) : `switchport port-security`, `maximum`, `violation protect|restrict|shutdown`,
   `mac-address`, `mac-address sticky`, `clear port-security`.
   - Un appareil non autorisé est bloqué selon le mode choisi ; en mode `shutdown`, le port passe en **err-disabled**
