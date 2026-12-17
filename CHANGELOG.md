@@ -2,6 +2,21 @@
 
 Les versions les plus récentes sont en haut.
 
+## 2.14.0
+
+- **Baie : PDU et onduleur (UPS)** : deux nouveaux équipements (palette « Alimentation ») à monter en baie. Le PDU occupe 1 U (10, 16 ou 32 A), l'onduleur 2 U (1 000, 1 500 ou 3 000 W).
+- **Puissance de la baie** : la capacité vient désormais des PDU et onduleurs montés dans la baie (la plus faible des deux). Sans eux, la puissance n'est pas estimable et la baie l'indique.
+- **Onduleur** : estimation de l'autonomie sur batterie selon la consommation ; alertes en cas de surcharge, d'absence de PDU ou d'onduleur.
+
+## 2.13.1
+
+- **DHCP (serveurs)** : nouveau champ **Fin de plage** à côté du début de plage ; le serveur n'attribue plus d'adresse au-delà.
+- **Aperçu des interfaces** : indique si l'adresse IP est **statique** ou **dynamique (DHCP)**.
+- **Exercices** : les trames d'un exercice qui n'étaient pas encore jouées ne se rejouent plus dans l'exercice suivant.
+- **Énoncés** : les ports sont écrits comme sur le schéma (Fa0/1, Gi0/1) au lieu de f0/1 et g0/1.
+- **Aide `?`** : les commandes n'apparaissent plus en double (par exemple en mode `config-subif` d'un routeur).
+- **Exercice VLAN et trunk** : le post-it ne passe plus derrière PC1.
+
 ## 2.13
 
 - **Nouveau logo** : icône de l'application, de la barre de navigation et de l'onglet mis à jour.

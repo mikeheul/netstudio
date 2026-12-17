@@ -1,6 +1,6 @@
 # Licence d'utilisation pédagogique — NetStudio
 
-**NetStudio v2.13**
+**NetStudio v2.14.0**
 © 2026 Mickaël MURMANN. Tous droits réservés.
 
 ## 1. Objet

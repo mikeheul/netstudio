@@ -1,17 +1,17 @@
-![NetStudio](netstudio-banniere.svg)
-
 # NetStudio
 
 Simulateur réseau **hors ligne** pour l'enseignement, dans l'esprit de Packet Tracer :
 schéma logique et physique, configuration d'équipements, terminal en ligne de commande, paquets animés, exercices.
 Pensé pour les étudiants **TSR (bac+2)** et **ASR (bac+3)**.
 
-> Version **2.13** · Windows (version portable, aucune installation)
+> Version **2.14.0** · Windows (version portable, aucune installation)
 > Usage pédagogique — voir [LICENCE.md](LICENCE.md)
+
+![Icône de NetStudio](icon.svg)
 
 ## Télécharger
 
-Récupérez le fichier **`NetStudio 2.13.0.exe`** dans la section
+Récupérez le fichier **`NetStudio 2.14.0.exe`** dans la section
 **Releases** de ce dépôt (ou à l'emplacement indiqué par votre enseignant).
 
 > Le nom exact du fichier suit la version : `NetStudio <version>.exe`.
